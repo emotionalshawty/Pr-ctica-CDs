@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dancing)",
+      "Bash(cd\\\\.\" 2>&1)",
+      "Bash(cp '/c/Users/alum-01/Downloads/informe.jrxml' '/c/Users/alum-01/eclipse-workspace/AppPrestamos/reports/informe.jrxml')",
+      "Bash(cp '/c/Users/alum-01/Downloads/Blank-cd.jpg' '/c/Users/alum-01/eclipse-workspace/AppPrestamos/reports/Blank-cd.jpg')",
+      "Bash(cp '/c/Users/alum-01/Downloads/dancing.png' '/c/Users/alum-01/eclipse-workspace/AppPrestamos/reports/dancing.png')",
+      "Bash(cp '/c/Users/alum-01/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar' '/c/Users/alum-01/eclipse-workspace/AppPrestamos/lib/' && echo \"OK\")",
+      "Bash(mvn --version)",
+      "PowerShell(Get-Command mvn -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
